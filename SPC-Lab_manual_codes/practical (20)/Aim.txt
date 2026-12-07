@@ -1,0 +1,11 @@
+Aim: Write user-defined functions for (a) calculating factorial, (b) checking prime number, and (c) swapping two numbers.
+Concept Used: 
+1.	User-Defined Function: A function created by the programmer to perform a specific task.
+2.	Function Declaration: Specifies the function name, return type, and parameters.
+3.	Function Calling: Executes a function whenever it is called.
+4.	Function Definition: Contains the actual statements to perform the required task.
+5.	Factorial: The product of all positive integers from 1 to a given number. For example, 5! = 5 × 4 × 3 × 2 × 1 = 120.
+6.	Prime Number: A number greater than 1 that is divisible only by 1 and itself.
+7.	Pointers: Variables that store the memory addresses of other variables.
+8.	Call by Address: Passes the address of variables to a function so that their original values can be modified.
+

@@ -1,0 +1,10 @@
+Aim:  Create a program using while loop to print the sum of first n natural numbers. 
+Concept Used: 
+1.	while Loop: Used to execute a block of statements repeatedly as long as the condition is true.
+2.	Variable Declaration: Used to declare variables such as n, i, and sum.
+3.	Initialization: Assigning initial values to variables before using them.
+4.	Loop Condition: The loop continues while i <= n.
+5.	Increment Operator (++): Increases the value of i by 1 after each iteration.
+6.	Accumulator Variable: The sum variable stores the running total.
+7.	scanf() Function: Used to accept input from the user.
+8.	printf() Function: Used to display the final sum.

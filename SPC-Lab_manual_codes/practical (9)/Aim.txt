@@ -1,0 +1,17 @@
+Aim:
+Write a program to evaluate each of the following equations.
+(v) (Vu+ at)
+(vi) S = ut +=at²
+(vii) T=2a + √b + 9c
+(viii) H = b2 + p2
+
+Concept Used:
+
+1. Variable Declaration and Initialization.
+2. Arithmetic Operators (+, -, *, /).
+3. Mathematical Expressions in C.
+4. Use of the math.h Header File.
+5. sqrt() Function to calculate Square Root.
+6. printf() Function to display results.
+7. scanf() Function to accept user input.
+8. Use of Float Data Type for Decimal Values.

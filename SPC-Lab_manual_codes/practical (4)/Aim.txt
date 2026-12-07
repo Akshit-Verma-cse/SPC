@@ -1,0 +1,11 @@
+Aim: 
+Write a C program to take user input of name, age, and marks in three subjects. Print the details in a formatted way.
+
+Concept Used:
+ 
+1.	stdio.h header file
+2.	Variables and data types (char, int, float)
+3.	printf() function for displaying output
+4.	scanf() function for taking user input
+5.	Format specifiers (%s, %d, %f)
+6.	Formatted output using printf()

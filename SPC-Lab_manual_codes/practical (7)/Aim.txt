@@ -1,0 +1,13 @@
+Aim: 
+Implement a program to perform arithmetic, relational, and logical, assignment, increment/decrement, and bitwise operations. Display results clearly.
+
+Concept Used:
+ 
+1.	Arithmetic Operators (+, -, *, /, %).
+2.	Relational Operators (>, <, >=, <=, ==, !=).
+3.	Logical Operators (&&, ||, !).
+4.	Assignment Operators (=, +=, -=, *=, /=).
+5.	Increment Operator (++), Decrement Operator (--).
+6.	Bitwise Operators (&, |, ^, ~, <<, >>).
+7.	printf() Function to display results.
+8.	Use of expressions and operators in C.

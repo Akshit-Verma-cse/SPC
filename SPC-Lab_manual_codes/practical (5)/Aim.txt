@@ -1,0 +1,13 @@
+Aim: 
+Declare variables of different types(int, float, char) and constants. Assign values and print them. Experiment with naming conventions and scope.
+
+Concept Used:
+
+1.	Variables and their declaration.
+2.	Data Types (int, float, char).
+3.	Variable Initialization and Assignment.
+4.	Constants using the const keyword.
+5.	Naming Conventions for Variables.
+6.	printf() Function for displaying values.
+7.	Format Specifiers (%d, %f, %c).
+8.	Scope of Variables.
